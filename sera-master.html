@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
 <title>더중앙플러스와 함께하는 SERA 주니어 아트 마스터</title>
 <meta name="description" content="더중앙플러스와 함께하는 SERA 주니어 아트 마스터 — 2027년 1~2월 6주 과정. 정가 450,000원, 론칭 특별가 270,000원(40% 할인). 중앙일보 기사 게재 · 공동 수료증 · 코엑스 미디어타워 광고 송출.">
 <meta property="og:type" content="website">
@@ -22,12 +23,8 @@
   --soft-pink:#fde8ef;--soft-blue:#e8f1fd;--hero1:#fff1e0;--hero2:#fde4ef;
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#151a2b;--surface:#1f2640;--text:#f1f3fa;--muted:#aab2cf;--line:#323b5e;
-  --soft-pink:#3a2335;--soft-blue:#1f3150;--hero1:#2a2236;--hero2:#33213a;color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#151a2b;--surface:#1f2640;--text:#f1f3fa;--muted:#aab2cf;--line:#323b5e;
-  --soft-pink:#3a2335;--soft-blue:#1f3150;--hero1:#2a2236;--hero2:#33213a;color-scheme:dark}
+/* 2026-12-06: 다크모드 기기에서도 원래(라이트) 팔레트로 고정 — 흰 카드 위 흰 글자 문제 방지 */
+:root,html,body{color-scheme:light only}
 html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:'Noto Sans KR',-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.7;word-break:keep-all}
@@ -75,8 +72,6 @@ footer .logos{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;font-w
 @media(max-width:720px){.grid2{grid-template-columns:1fr}.sera-row{grid-template-columns:repeat(2,1fr)}.cta{margin-left:0}}
 /* ===== Colorful theme ===== */
 :root{--c-pink:#ff4f8b;--c-orange:#ff9f1c;--c-yellow:#ffd23f;--c-green:#2ec47a;--c-blue:#2f8cff;--c-purple:#8b5cf6;--sec-a:#fff4d6;--sec-b:#e9f6ff;--sec-c:#ffeaf2;--sec-d:#eafaf1}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sec-a:#2b2740;--sec-b:#17263f;--sec-c:#33213a;--sec-d:#173229}}
-:root[data-theme="dark"]{--sec-a:#2b2740;--sec-b:#17263f;--sec-c:#33213a;--sec-d:#173229}
 .hero{position:relative;background:radial-gradient(circle at 12% 18%,rgba(255,210,63,.55),transparent 38%),radial-gradient(circle at 88% 12%,rgba(255,79,139,.45),transparent 40%),radial-gradient(circle at 80% 90%,rgba(47,140,255,.40),transparent 42%),radial-gradient(circle at 15% 90%,rgba(46,196,122,.40),transparent 40%),var(--hero1)}
 .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;pointer-events:none}
 .hero::before{width:180px;height:180px;right:-40px;top:90px;background:var(--c-purple);opacity:.25}
@@ -184,8 +179,11 @@ footer{background:linear-gradient(135deg,#1b2a4e,#4b2a7a)}
 .ex-card figcaption span{color:var(--muted);font-size:12.5px;line-height:1.6}
 .ex-note{margin:14px 0 0;font-size:12.5px;color:var(--muted)}
 /* ===== 2026-12 수정: 모집 마감 / 혜택 주석 ===== */
-.deadline{display:flex;width:fit-content;align-items:center;gap:8px;margin:24px 0 0;padding:9px 18px;border-radius:14px;background:rgba(255,255,255,.92);border:2px solid var(--c-pink);color:var(--c-pink);font-weight:900;font-size:15px;letter-spacing:-.2px;box-shadow:0 6px 16px rgba(255,79,139,.18);line-height:1.4}
-.deadline strong{color:var(--text);font-weight:900}
+.deadline{display:flex;flex-wrap:wrap;width:fit-content;align-items:center;gap:8px;margin:24px 0 0;padding:9px 18px;border-radius:14px;background:#ffffff;border:2px solid var(--c-pink);color:#e8457c;font-weight:900;font-size:15px;letter-spacing:-.2px;box-shadow:0 6px 16px rgba(255,79,139,.18);line-height:1.4}
+.deadline strong{color:#1A1D29;font-weight:900}
+.dday{display:inline-block;margin-left:2px;padding:3px 10px;border-radius:999px;background:#ff3b5c;color:#ffffff;font-size:13px;font-weight:900;letter-spacing:.4px;line-height:1.3;white-space:nowrap;box-shadow:0 2px 6px rgba(255,59,92,.35)}
+.dday.closed{background:#64748b;box-shadow:none}
+@media(max-width:430px){.deadline{padding:8px 14px;font-size:13.5px;gap:6px}.dday{font-size:12px;padding:2px 8px}}
 .deadline-inline{color:var(--c-pink);font-weight:900;font-size:15.5px}
 .bnote{margin:10px 0 0!important;padding-top:9px;border-top:1px dashed rgba(31,42,68,.16);font-size:12.3px;line-height:1.62;color:var(--muted)}
 .benefits-grid{align-items:stretch;gap:16px}
@@ -227,7 +225,7 @@ footer{background:linear-gradient(135deg,#1b2a4e,#4b2a7a)}
     <div class="sera">SERA</div>
     <h2>주니어 아트 마스터</h2>
     <p class="quote">“아이들의 <em>스토리텔링 능력</em>과 <em>회복탄력성</em>까지<br>입체적으로 키워주는 SERA 프로그램”</p>
-    <p class="deadline">🗓 모집 마감 <strong>2026년 12월 27일(일)까지</strong></p>
+    <p class="deadline">🗓 모집 마감 <strong>2026년 12월 27일(일)까지</strong> <b class="dday" id="dday">D-21</b></p>
     <span class="badge">📰 중앙일보 기사 게재</span>
     <span class="badge">📺 코엑스 미디어타워 광고 송출</span>
     <a class="cta" href="#apply">수강 문의하기</a>
@@ -370,5 +368,27 @@ footer{background:linear-gradient(135deg,#1b2a4e,#4b2a7a)}
   <div class="logos"><span>The JoongAng Plus</span><span>foxart</span><span>SDX 재단</span><span>키자니아</span></div>
   <div>세상의 모든 아이들에게 특별한 성장의 기회를</div>
 </footer>
+<script>
+/* 모집 마감 D-day — 한국 시간(KST) 기준으로 오늘 날짜를 계산해 표시 */
+(function () {
+  var DEADLINE = '2026-12-27'; /* 모집 마감일 (KST) */
+  var el = document.getElementById('dday');
+  if (!el) return;
+  var now = new Date();
+  var kstWall = new Date(now.getTime() + 9 * 3600000); /* 기기 시간대와 무관하게 KST(UTC+9) 벽시계 */
+  var todayUTC = Date.UTC(kstWall.getUTCFullYear(), kstWall.getUTCMonth(), kstWall.getUTCDate());
+  var p = DEADLINE.split('-');
+  var endUTC = Date.UTC(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10));
+  var diff = Math.round((endUTC - todayUTC) / 86400000);
+  if (diff > 0) {
+    el.textContent = 'D-' + diff;
+  } else if (diff === 0) {
+    el.textContent = 'D-DAY 오늘 마감';
+  } else {
+    el.textContent = '모집 마감';
+    el.className = 'dday closed';
+  }
+})();
+</script>
 </body>
 </html>
