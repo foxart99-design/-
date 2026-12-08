@@ -52,7 +52,8 @@ h1 .yr{font-family:Montserrat,"Noto Sans KR",sans-serif;font-weight:800;color:#f
 .hosts{display:grid;gap:10px;margin-top:26px;padding-top:24px;border-top:1px solid rgba(185,217,194,.24)}
 .host-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
 .chip-label{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(185,217,194,.55);border-radius:999px;padding:6px 14px;font:700 13.5px/1 "Noto Sans KR",sans-serif;color:var(--mint);letter-spacing:.02em}
-.host-names{display:flex;flex-wrap:wrap;align-items:center;gap:2px 9px;font:500 15px/1.55 "Noto Sans KR",sans-serif;color:#e6f0e8}
+.host-names{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;font:500 15px/1.55 "Noto Sans KR",sans-serif;color:#e6f0e8}
+.hn{display:inline-flex;align-items:baseline;gap:9px;white-space:nowrap}
 .host-names b{font:700 15.5px/1.55 "Noto Sans KR",sans-serif;color:#fff}
 .host-names em{font:600 11.5px/1 Montserrat,sans-serif;font-style:normal;letter-spacing:.05em;color:var(--mint);margin-left:5px;transform:translateY(-1px)}
 .host-names .sep{color:rgba(185,217,194,.55)}
@@ -174,7 +175,8 @@ footer a{color:var(--leaf);font:700 15px Montserrat,sans-serif;text-decoration:n
   .hosts{gap:8px;margin-top:22px;padding-top:20px}
   .host-row{gap:6px 10px}
   .chip-label{font-size:12.5px;padding:5px 11px}
-  .host-names{font-size:14px;gap:1px 6px}
+  .host-names{font-size:14px;gap:3px 14px}
+  .hn{gap:7px}
   .host-names b{font-size:14.5px}
   .host-names em{font-size:10.5px}
   .only-line{gap:8px;margin-top:18px}
@@ -211,8 +213,8 @@ footer a{color:var(--leaf);font:700 15px Montserrat,sans-serif;text-decoration:n
 <span class="venue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s7-6.4 7-11a7 7 0 1 0-14 0c0 4.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>판교스타트업캠퍼스 1동 2층 다목적홀</span>
 </p>
 <div class="hosts">
-<div class="host-row"><span class="chip-label">주최</span><span class="host-names"><b>SDX재단</b><span class="sep">·</span><b>사단법인 대한환경공학회</b><em>KSEE</em><span class="sep">·</span><b>한국환경경영학회</b></span></div>
-<div class="host-row"><span class="chip-label">주관</span><span class="host-names"><b>RE WORLD FORUM</b><span class="sep">·</span><b>KCL</b></span></div>
+<div class="host-row"><span class="chip-label">주최</span><span class="host-names"><span class="hn"><b>SDX재단</b></span><span class="hn"><b>사단법인 대한환경공학회</b><em>KSEE</em></span><span class="hn"><b>한국환경경영학회</b></span></span></div>
+<div class="host-row"><span class="chip-label">주관</span><span class="host-names"><span class="hn"><b>RE WORLD FORUM</b></span><span class="hn"><b>KCL</b></span></span></div>
 </div>
 <div class="only-line">
 <span class="inv-badge">INVITATION ONLY</span>
