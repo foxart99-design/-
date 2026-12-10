@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>폭스아트 귀크니 안내 · 한지민</title>
+<style>
+  :root {
+    --bg: #FAF8F5;
+    --card: #FFFFFF;
+    --ink: #2B2623;
+    --muted: #7B726C;
+    --line: #EFEAE4;
+    --accent: #E85A3C;
+    --accent-soft: #FFF1ED;
+    --green-soft: #F1F8F4;
+    --green: #2E7D52;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    padding: 20px 16px 40px;
+  }
+  .wrap { max-width: 440px; margin: 0 auto; }
+  .header {
+    display: flex; align-items: center; gap: 10px;
+    padding: 8px 4px 18px;
+  }
+  .fox-badge {
+    width: 36px; height: 36px; border-radius: 12px;
+    background: var(--accent-soft);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; flex-shrink: 0;
+  }
+  .hello { font-size: 15px; font-weight: 600; color: var(--ink); }
+  .hello span { display: block; font-size: 12px; font-weight: 400; color: var(--muted); margin-top: 1px; }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 20px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 10px rgba(43, 38, 35, 0.03);
+  }
+  .tag {
+    display: inline-block;
+    font-size: 11px; font-weight: 600;
+    color: var(--accent); background: var(--accent-soft);
+    padding: 4px 10px; border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .student-title { font-size: 21px; font-weight: 700; letter-spacing: -0.02em; }
+  .period { font-size: 14px; color: var(--muted); margin-top: 4px; }
+
+  .summary-row {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: 16px; padding-top: 16px;
+    border-top: 1px solid var(--line);
+  }
+  .sum-item { flex: 1; }
+  .sum-label { font-size: 12px; color: var(--muted); }
+  .sum-val { font-size: 16px; font-weight: 700; margin-top: 2px; }
+  .sum-val.accent { color: var(--accent); }
+
+  .sec-title {
+    font-size: 14px; font-weight: 700; margin-bottom: 12px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .sec-sub { font-size: 12px; font-weight: 400; color: var(--muted); }
+
+  .chips {
+    display: flex; flex-wrap: wrap; gap: 7px;
+  }
+  .chip {
+    font-size: 13px; font-weight: 600;
+    padding: 6px 11px; border-radius: 10px;
+    background: var(--green-soft); color: var(--green);
+  }
+  .chip.off {
+    background: #F4F2EF; color: #ABA39D;
+    font-weight: 400; text-decoration: line-through;
+  }
+  .legend {
+    display: flex; gap: 12px; margin-top: 12px; font-size: 11.5px; color: var(--muted);
+  }
+  .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+  .dot.on { background: var(--green); }
+  .dot.off { background: #C8C1BC; }
+
+  .note-box {
+    background: var(--bg);
+    border-radius: 12px;
+    padding: 13px 14px;
+    font-size: 13.5px; color: var(--ink);
+    margin-top: 14px;
+  }
+  .note-box strong { color: var(--accent); font-weight: 600; }
+
+  .footer {
+    text-align: center;
+    padding: 10px 4px 0;
+    font-size: 12.5px; color: var(--muted);
+  }
+  .footer a { color: var(--ink); font-weight: 600; text-decoration: none; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div class="fox-badge">🦊</div>
+      <div class="hello">
+        폭스아트 에이전트 귀크니예요
+        <span>귀큰여우창작소 청담연구센터</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="tag">겨울·봄 수강 안내</div>
+      <div class="student-title">한지민 학생</div>
+      <div class="period">2026. 12. 5.(토) ~ 2027. 3. 27.(토)</div>
+
+      <div class="summary-row">
+        <div class="sum-item">
+          <div class="sum-label">수업 구성</div>
+          <div class="sum-val">총 12회 <span style="font-size:13px;font-weight:500;color:var(--muted);">(11회+보강1)</span></div>
+        </div>
+        <div class="sum-item" style="text-align:right;">
+          <div class="sum-label">수강료</div>
+          <div class="sum-val accent">924,000원</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="sec-title">
+        <span>토요일 수업 일정</span>
+        <span class="sec-sub">출석 11회 · 결석 6회</span>
+      </div>
+      <div class="chips">
+        <span class="chip off">12/5</span>
+        <span class="chip">12/12</span>
+        <span class="chip off">12/19</span>
+        <span class="chip">12/26</span>
+        <span class="chip">1/2</span>
+        <span class="chip">1/9</span>
+        <span class="chip">1/16</span>
+        <span class="chip">1/23</span>
+        <span class="chip off">1/30</span>
+        <span class="chip off">2/6</span>
+        <span class="chip off">2/13</span>
+        <span class="chip off">2/20</span>
+        <span class="chip">2/27</span>
+        <span class="chip">3/6</span>
+        <span class="chip">3/13</span>
+        <span class="chip">3/20</span>
+        <span class="chip">3/27</span>
+      </div>
+      <div class="legend">
+        <span><span class="dot on"></span>출석 예정</span>
+        <span><span class="dot off"></span>사전 결석</span>
+      </div>
+
+      <div class="note-box">
+        미리 알려주신 일정에 맞춰 나머지 <strong>1회 보강</strong>을 챙겨드려요. 보강은 정규수업에서 <strong>30~60분씩 나누어</strong> 진행합니다.
+      </div>
+    </div>
+
+    <div class="footer">
+      일정 변경이나 문의는 편하게 연락 주세요 · <a href="tel:010-9519-9790">010-9519-9790</a>
+    </div>
+  </div>
+</body>
+</html>
