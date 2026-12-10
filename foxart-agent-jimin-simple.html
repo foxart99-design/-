@@ -102,6 +102,47 @@
   }
   .note-box strong { color: var(--accent); font-weight: 600; }
 
+  /* ---------- 작은 약속 ---------- */
+  .promise-card {
+    background: linear-gradient(180deg, #FFF9F5 0%, #FFFFFF 42%);
+    border-color: #F6E7DE;
+  }
+  .promise-intro {
+    font-size: 12.5px; color: var(--muted);
+    margin: -4px 0 14px; line-height: 1.6;
+  }
+  .promise-list { list-style: none; }
+  .p-item {
+    display: flex; align-items: flex-start; gap: 11px;
+    padding: 11px 0;
+    border-top: 1px dashed #F0E7E0;
+  }
+  .p-item:first-child { border-top: 0; padding-top: 2px; }
+  .p-item:last-child { padding-bottom: 2px; }
+  .p-ico {
+    flex: 0 0 auto; width: 32px; height: 32px;
+    border-radius: 11px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px; line-height: 1;
+    background: var(--accent-soft);
+  }
+  .p-ico.mint  { background: #EAF6EF; }
+  .p-ico.lemon { background: #FFF6DE; }
+  .p-ico.sky   { background: #EAF2FA; }
+  .p-ico.lilac { background: #F2EEFA; }
+  .p-body { flex: 1; min-width: 0; }
+  .p-name { font-size: 13.5px; font-weight: 700; color: var(--ink); }
+  .p-text {
+    font-size: 12.5px; color: var(--muted); line-height: 1.6;
+    margin-top: 2px; word-break: keep-all;
+  }
+  .p-text strong { color: var(--accent); font-weight: 600; }
+  .promise-end {
+    margin-top: 14px; padding-top: 13px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px; color: var(--muted); text-align: center;
+  }
+
   .footer {
     text-align: center;
     padding: 10px 4px 0;
@@ -169,6 +210,75 @@
       <div class="note-box">
         미리 알려주신 일정에 맞춰 나머지 <strong>1회 보강</strong>을 챙겨드려요. 보강은 정규수업에서 <strong>30~60분씩 나누어</strong> 진행합니다.
       </div>
+    </div>
+
+    <div class="card promise-card">
+      <div class="sec-title">
+        <span>🦊 귀크니가 알려드리는 작은 약속</span>
+        <span class="sec-sub">8가지</span>
+      </div>
+      <p class="promise-intro">딱딱한 규정 말고, 지민이 수업에 필요한 것만 짧게 모았어요.</p>
+
+      <ul class="promise-list">
+        <li class="p-item">
+          <span class="p-ico">⏰</span>
+          <div class="p-body">
+            <div class="p-name">수업 시간</div>
+            <div class="p-text">매주 토요일 <strong>11:30~13:30</strong> · 120분이에요.</div>
+          </div>
+        </li>
+        <li class="p-item">
+          <span class="p-ico mint">🗓</span>
+          <div class="p-body">
+            <div class="p-name">수강기간</div>
+            <div class="p-text">2026. 12. 5. ~ 2027. 3. 27. · 17주예요.</div>
+          </div>
+        </li>
+        <li class="p-item">
+          <span class="p-ico lemon">🤒</span>
+          <div class="p-body">
+            <div class="p-name">미리 알려주신 결석</div>
+            <div class="p-text">정규수업에서 <strong>30~60분씩</strong> 나누어 보강해 드려요.</div>
+          </div>
+        </li>
+        <li class="p-item">
+          <span class="p-ico sky">🌙</span>
+          <div class="p-body">
+            <div class="p-name">당일 결석</div>
+            <div class="p-text">보강은 어려워요. 시간과 선생님이 지민이 시간으로 고정되어 있거든요.</div>
+          </div>
+        </li>
+        <li class="p-item">
+          <span class="p-ico lilac">⏳</span>
+          <div class="p-body">
+            <div class="p-name">남은 수업</div>
+            <div class="p-text">수강기간(<strong>2027. 3. 27.</strong>)이 지나면 소멸되니, 그 전에 말씀해 주세요.</div>
+          </div>
+        </li>
+        <li class="p-item">
+          <span class="p-ico mint">💳</span>
+          <div class="p-body">
+            <div class="p-name">결제</div>
+            <div class="p-text">결제선생 링크나 계좌이체로 해요. 현장 단말기는 없어요.</div>
+          </div>
+        </li>
+        <li class="p-item">
+          <span class="p-ico lemon">🎨</span>
+          <div class="p-body">
+            <div class="p-name">수강료</div>
+            <div class="p-text"><strong>924,000원</strong> · 수강료 864,000원 + 재료비 60,000원(3개월 12회)</div>
+          </div>
+        </li>
+        <li class="p-item">
+          <span class="p-ico">💬</span>
+          <div class="p-body">
+            <div class="p-name">취소·환불</div>
+            <div class="p-text">상황을 보고 개별로 안내드려요. 편하게 연락 주세요.</div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="promise-end">약속은 여기까지! 궁금한 건 언제든 물어보세요 🦊</div>
     </div>
 
     <div class="footer">
