@@ -112,7 +112,7 @@ h3.title::after{content:"";position:absolute;left:0;bottom:0;width:90px;height:6
 .ooh a{color:var(--c-purple)}
 footer{background:linear-gradient(135deg,#1b2a4e,#4b2a7a)}
 .tower{width:150px;margin:4px auto 26px;filter:drop-shadow(0 14px 22px rgba(0,0,0,.35))}
-.tower .screen{position:relative;aspect-ratio:9/16;border:6px solid #0d0d14;border-radius:10px;overflow:hidden;background:#000}
+.tower .screen{position:relative;aspect-ratio:16/9;border:6px solid #0d0d14;border-radius:10px;overflow:hidden;background:#000}
 .tower .slide{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:10px;font-weight:900;font-size:15px;line-height:1.35;color:#fff;opacity:0;animation:tw 9s infinite}
 .tower .slide span{display:block;font-size:30px;margin-bottom:6px}
 .tower .s1{background:linear-gradient(160deg,var(--c-pink),var(--c-orange))}
@@ -126,9 +126,9 @@ footer{background:linear-gradient(135deg,#1b2a4e,#4b2a7a)}
 </style>
 <style>
 :root{--i1:url(sera-photos/tower-1.jpg);--i2:url(sera-photos/tower-2.jpg);--i3:url(sera-photos/tower-3.jpg);--i4:url(sera-photos/tower-4.jpg);--i5:url(sera-photos/tower-5.jpg);--i6:url(sera-photos/tower-6.jpg);--i7:url(sera-photos/tower-7.jpg);--i8:url(sera-photos/tower-8.jpg);}
-.tower{width:min(210px,62vw)}
+.tower{width:min(440px,90vw)}
 .tower .slide{padding:0;background-size:cover;background-position:center;animation:tw8 24s infinite}
-.tower .screen::after{content:"SERA \00d7  \b354\c911\c559\d50c\b7ec\c2a4";position:absolute;left:0;right:0;bottom:0;padding:22px 8px 8px;font-size:11px;font-weight:700;color:#fff;text-align:center;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.tower .screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#000}
 @keyframes tw8{0%{opacity:0}3%,10.4%{opacity:1}12.6%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.tower .slide{animation:none}.tower .slide:first-child{opacity:1}}
 .thumbs{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 14px;margin:0 0 20px}
@@ -373,14 +373,17 @@ footer .logos .kz-chip img{display:block;height:22px;width:auto}
       <h3>코엑스 미디어타워에서 만나보세요</h3>
       <p>SERA 주니어 아트 마스터가 코엑스 미디어타워 대형 전광판에 광고로 송출됩니다. 영상으로 확인해 보세요.</p>
       <p class="ooh-note">※ 본 과정 홍보용 옥외광고 송출이며, 개별 학생 작품·사진이 송출되는 것은 아닙니다.</p>
-      <div class="tower" aria-hidden="true">
-        <div class="screen"><div class="slide" style="background-image:var(--i1);animation-delay:0s"></div><div class="slide" style="background-image:var(--i2);animation-delay:3s"></div><div class="slide" style="background-image:var(--i3);animation-delay:6s"></div><div class="slide" style="background-image:var(--i4);animation-delay:9s"></div><div class="slide" style="background-image:var(--i5);animation-delay:12s"></div><div class="slide" style="background-image:var(--i6);animation-delay:15s"></div><div class="slide" style="background-image:var(--i7);animation-delay:18s"></div><div class="slide" style="background-image:var(--i8);animation-delay:21s"></div></div><div class="base">MEDIA TOWER</div>
+      <div class="tower">
+        <div class="screen"><video controls playsinline muted autoplay loop preload="metadata" poster="sera-chairman-2026-thumb.jpg" aria-label="코엑스 미디어타워 송출 영상 — 전하진 SDX재단 이사장 47초 영상">
+          <source src="sera-chairman-2026.mp4" type="video/mp4">
+          이 브라우저에서는 동영상을 재생할 수 없습니다. <a href="sera-chairman-2026.mp4">영상 파일 내려받기</a>
+        </video></div><div class="base">MEDIA TOWER</div>
       </div>
       <p class="tower-note">※ 송출 연출을 재현한 예시 이미지이며, 실제 송출 영상과 다를 수 있습니다.</p>
       <div class="thumbs" aria-hidden="true"><div class="th" style="background-image:var(--i1)"></div><div class="th" style="background-image:var(--i2)"></div><div class="th" style="background-image:var(--i3)"></div><div class="th" style="background-image:var(--i4)"></div><div class="th" style="background-image:var(--i5)"></div><div class="th" style="background-image:var(--i6)"></div><div class="th" style="background-image:var(--i7)"></div><div class="th" style="background-image:var(--i8)"></div></div>
       <div class="links">
         <a href="https://youtube.com/shorts/WiU4FHADa7Q?feature=shared" target="_blank" rel="noopener">▶ 수업 영상 보기</a>
-        <a href="https://youtu.be/yKjFcxz7n1U?si=OKA6YZ-gQUK5LkW6" target="_blank" rel="noopener">▶ 광고 영상 보기</a>
+        <a href="https://foxart99-design.github.io/-/sera-chairman-2026.html" target="_blank" rel="noopener">▶ 광고 영상 보기</a>
       </div>
     </div>
 
