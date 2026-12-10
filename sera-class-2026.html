@@ -20,8 +20,8 @@
   .eyebrow { font-size: 12px; letter-spacing: .14em; color: #c8a26a; text-transform: uppercase; margin: 0 0 10px; }
   h1 { font-size: 20px; font-weight: 700; margin: 0 0 6px; line-height: 1.4; }
   .sub { font-size: 13px; color: #b8b0a6; margin: 0 0 18px; }
-  .player { position: relative; width: 100%; border-radius: 14px; overflow: hidden; background: #000; box-shadow: 0 16px 40px rgba(0,0,0,.5); }
-  .player video { display: block; width: 100%; height: auto; }
+  .player { position: relative; width: 100%; border-radius: 14px; overflow: hidden; background: #000; box-shadow: 0 16px 40px rgba(0,0,0,.5); display: flex; justify-content: center; align-items: center; }
+  .player video { display: block; max-height: 80vh; width: auto; max-width: 100%; height: auto; margin: 0 auto; }
   .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
   .links a {
     flex: 1 1 220px; text-align: center; padding: 14px 18px; border-radius: 10px;
@@ -36,7 +36,7 @@
   <main class="wrap">
     <p class="eyebrow">SERA Junior Art Master</p>
     <h1>SERA 주니어 아트 마스터 수업 현장 영상</h1>
-    <p class="sub">질문하고 탐구하며 스스로 주제를 찾는 미술 — 30초</p>
+    <p class="sub">질문하고 탐구하며 스스로 주제를 찾는 미술 — 실제 수업 현장, 46초</p>
     <div class="player">
       <video controls playsinline autoplay preload="metadata"
              poster="https://foxart99-design.github.io/-/sera-class-2026-thumb.jpg">
