@@ -223,6 +223,21 @@ footer{background:linear-gradient(135deg,#1b2a4e,#4b2a7a)}
   h3.title,.sub,h4{break-after:avoid;page-break-after:avoid}
   .tower .slide{animation:none!important}
 }
+/* ===== 이사장 인사 영상 · 키자니아 로고 ===== */
+.chairman{background:var(--surface);padding:44px 0 48px;border-bottom:1px solid var(--line)}
+.chairman .video-box{max-width:760px;margin:0 auto;border-radius:14px;overflow:hidden;background:#0f1220;box-shadow:0 14px 34px rgba(31,42,68,.16)}
+.chairman video{width:100%;max-width:760px;display:block;margin:0 auto;border-radius:12px}
+.chairman .video-note{margin:12px auto 0;max-width:760px;text-align:center;font-size:13.5px;color:var(--muted)}
+.benefit .kz-logo{display:block;height:26px;width:auto;margin:10px 0 10px}
+footer .logos{align-items:center}
+footer .logos .kz-chip{display:inline-flex;align-items:center;justify-content:center;background:#fff;border-radius:10px;padding:5px 12px;line-height:0}
+footer .logos .kz-chip img{display:block;height:22px;width:auto}
+@media(max-width:560px){.chairman{padding:34px 0 38px}.benefit .kz-logo{height:23px}footer .logos{gap:18px;font-size:18px}footer .logos .kz-chip img{height:20px}}
+@media print{
+  .chairman{padding:20px 0}
+  .chairman .video-box{box-shadow:none}
+  .chairman video{max-width:420px}
+}
 
 </style>
 </head>
@@ -244,6 +259,19 @@ footer{background:linear-gradient(135deg,#1b2a4e,#4b2a7a)}
     <a class="cta" href="#apply">수강 문의하기</a>
   </div>
 </header>
+
+<div class="chairman" id="chairman">
+  <div class="wrap">
+    <h3 class="title">SDX재단 이사장 전하진 · SERA 인사 영상</h3>
+    <p class="sub">AI 시대에 아이들에게 남아야 할 것 — 더중앙플러스 × 귀큰여우창작소 × SDX 재단, SERA 주니어 아트 마스터를 응원하는 인사말 (47초)</p>
+    <div class="video-box">
+      <video controls playsinline preload="metadata" poster="sera-chairman-2026-thumb.jpg" style="width:100%;max-width:760px;display:block;margin:0 auto;border-radius:12px;" aria-label="SDX재단 이사장 전하진 인사 영상">
+        <source src="sera-chairman-2026.mp4" type="video/mp4">
+        이 브라우저에서는 동영상을 재생할 수 없습니다. <a href="sera-chairman-2026.mp4">영상 파일 내려받기</a>
+      </video>
+    </div>
+  </div>
+</div>
 
 <section id="info">
   <div class="wrap">
@@ -308,7 +336,7 @@ footer{background:linear-gradient(135deg,#1b2a4e,#4b2a7a)}
     <div class="grid2 benefits-grid">
       <div class="benefit"><h4>📰 중앙일보 기사 게재</h4><p>수업 현장과 아이들의 성장 스토리를 중앙일보 기사로 소개합니다.</p><p class="bnote">※ 과정 취재 및 스케치 보도 형태이며, 개별 수강생 전원 노출이 아닙니다. 게재 매체(지면·온라인)와 시점은 편집 일정에 따릅니다.</p></div>
         <div class="benefit"><h4>⭐ 더중앙플러스 × 귀큰여우창작소 × SDX 재단 공동 수료증</h4><p>더중앙플러스, 귀큰여우창작소, SDX 재단이 함께하는 프리미엄 아트 프로그램 수료증을 수여합니다.</p><p class="bnote">※ 전체 6회 과정 중 4회 이상 출석 및 작품 완성 시 발급됩니다.</p></div>
-        <div class="benefit" style="border-left-color:var(--c-green)"><h4 style="color:var(--c-green)">🎢 키자니아 후원 · 수강생 전원 40% 할인권</h4><p>직업 체험 테마파크 키자니아가 후원하여 수강생 전원에게 입장 할인권을 제공합니다.</p><p class="bnote">※ 세부 발급 시기·유효기간·이용 제한은 제휴사 확정 기준에 따라 별도 안내됩니다.</p></div>
+        <div class="benefit" style="border-left-color:var(--c-green)"><h4 style="color:var(--c-green)">🎢 키자니아 후원 · 수강생 전원 40% 할인권</h4><img class="kz-logo" src="kidzania-seoul-logo.png" alt="키자니아 서울 (KidZania Seoul)" width="83" height="26"><p>직업 체험 테마파크 키자니아가 후원하여 수강생 전원에게 입장 할인권을 제공합니다.</p><p class="bnote">※ 세부 발급 시기·유효기간·이용 제한은 제휴사 확정 기준에 따라 별도 안내됩니다.</p></div>
       <div class="care"><h4>👪 학부모 케어 프로그램 ‘SERA 성장 리포트’</h4><p>아이의 6주간 변화 과정을 담은 맞춤형 성장리포트를 수업 종료 후 학부모에게 발송합니다.</p></div>
     </div>
 
@@ -392,7 +420,7 @@ footer{background:linear-gradient(135deg,#1b2a4e,#4b2a7a)}
 </section>
 
 <footer>
-  <div class="logos"><span>The JoongAng Plus</span><span>foxart</span><span>SDX 재단</span><span>키자니아</span></div>
+  <div class="logos"><span>The JoongAng Plus</span><span>foxart</span><span>SDX 재단</span><span class="kz-chip"><img src="kidzania-seoul-logo.png" alt="키자니아 서울 (KidZania Seoul)"></span></div>
   <div>세상의 모든 아이들에게 특별한 성장의 기회를</div>
 </footer>
 <script>
