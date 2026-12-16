@@ -48,6 +48,7 @@ h3.title{font-size:clamp(22px,4vw,30px);margin:0 0 8px;font-weight:900}
 .info li{display:flex;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line)}
 .info li:last-child{border:0}
 .info dt,.info .k{min-width:72px;font-weight:700;color:var(--pink)}
+.info li .seat-inline b{font-weight:900;color:inherit}
 .info small{display:block;color:var(--muted)}
 .sera-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:24px 0}
 .sc{text-align:center}
@@ -96,6 +97,11 @@ h3.title::after{content:"";position:absolute;left:0;bottom:0;width:90px;height:6
 .info li:nth-child(2) .k{color:var(--c-orange)}
 .info li:nth-child(3) .k{color:var(--c-green)}
 .info li:nth-child(4) .k{color:var(--c-blue)}
+/* 2026-12-16: '모집 정원' 항목이 두 번째로 들어가며 키 색 순서 재정렬 */
+.info li:nth-child(2) .k{color:var(--c-purple)}
+.info li:nth-child(3) .k{color:var(--c-orange)}
+.info li:nth-child(5) .k{color:var(--c-blue)}
+.info li:nth-child(6) .k{color:var(--c-pink)}
 .dot{box-shadow:0 10px 20px rgba(0,0,0,.18);border:4px solid rgba(255,255,255,.7)}
 .sera-row .sc:nth-child(1) .dot{background:linear-gradient(135deg,#ff7aa8,var(--c-pink))}
 .sera-row .sc:nth-child(2) .dot{background:linear-gradient(135deg,#ffc15a,var(--c-orange))}
@@ -201,6 +207,21 @@ footer{background:linear-gradient(135deg,#1b2a4e,#4b2a7a)}
 .dday.closed{background:#64748b;box-shadow:none}
 @media(max-width:430px){.deadline{padding:8px 14px;font-size:13.5px;gap:6px}.dday{font-size:12px;padding:2px 8px}}
 .deadline-inline{color:var(--c-pink);font-weight:900;font-size:15.5px}
+/* ===== 2026-12-16 추가: 선착순 100명 한정 · 잔여석 배지 ===== */
+.seats{width:fit-content;max-width:100%;margin:12px 0 0;padding:13px 20px 15px;border-radius:16px;background:#ffffff;border:2px solid rgba(255,79,139,.38);box-shadow:0 8px 22px rgba(255,79,139,.18)}
+.seats-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;line-height:1.3}
+.seats-label{font-weight:900;font-size:15px;color:#1A1D29;letter-spacing:-.2px}
+.seats-count{display:inline-block;padding:3px 11px;border-radius:999px;background:linear-gradient(90deg,var(--c-pink),var(--c-orange));color:#ffffff;font-size:13px;font-weight:900;letter-spacing:.2px;line-height:1.3;white-space:nowrap;box-shadow:0 2px 6px rgba(255,79,139,.3)}
+.seats-count b{font-size:15.5px;font-weight:900;margin:0 1px}
+.seats-bar{position:relative;width:230px;max-width:100%;height:9px;margin:10px 0 0;border-radius:999px;background:#ffe3ec;overflow:hidden}
+.seats-bar span{display:block;height:100%;width:64%;border-radius:999px;background:linear-gradient(90deg,var(--c-pink),var(--c-orange));transition:width .45s ease}
+.seats-note{display:block;margin:7px 0 0;font-size:12px;line-height:1.4;font-weight:700;color:var(--muted)}
+.seats.closed{border-color:#d7dce6;box-shadow:0 6px 16px rgba(100,116,139,.14)}
+.seats.closed .seats-count{background:#64748b;box-shadow:none}
+.seats.closed .seats-bar{background:#eef1f6}
+.seats.closed .seats-bar span{background:#94a3b8}
+@media(max-width:430px){.seats{padding:11px 14px 13px}.seats-label{font-size:13.5px}.seats-count{font-size:12px;padding:2px 9px}.seats-count b{font-size:14px}.seats-bar{width:180px}}
+.seat-inline{color:var(--c-pink);font-weight:900;font-size:15.5px;white-space:nowrap}
 .bnote{margin:10px 0 0!important;padding-top:9px;border-top:1px dashed rgba(31,42,68,.16);font-size:12.3px;line-height:1.62;color:var(--muted)}
 .benefits-grid{align-items:stretch;gap:16px}
 .benefits-grid .benefit,.benefits-grid .care{margin-bottom:0}
@@ -257,7 +278,15 @@ footer .logos .kz-chip img{display:block;height:22px;width:auto}
     <div class="sera">SERA</div>
     <h2>주니어 아트 마스터</h2>
     <p class="quote">“아이들의 <em>스토리텔링 능력</em>과 <em>회복탄력성</em>까지<br>입체적으로 키워주는 SERA 프로그램”</p>
-    <p class="deadline">🗓 모집 마감 <strong>2026년 12월 27일(일)까지</strong> <b class="dday" id="dday">D-21</b></p>
+    <p class="deadline">🗓 모집 마감 <strong>2026년 12월 27일(일)까지</strong> <b class="dday" id="dday">D-11</b></p>
+    <div class="seats" id="seats">
+      <div class="seats-top">
+        <span class="seats-label">🎟️ 선착순 100명 한정</span>
+        <span class="seats-count" id="seatsCount">잔여 <b id="seatsLeft">36</b>석</span>
+      </div>
+      <div class="seats-bar" id="seatsBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="64" aria-label="정원 100명 중 신청 진행률"><span id="seatsFill" style="width:64%"></span></div>
+      <span class="seats-note" id="seatsNote">정원 100명 중 64명 신청 완료 · 64% (선착순 마감)</span>
+    </div>
     <span class="badge">📰 중앙일보 기사 게재</span>
     <span class="badge">📺 코엑스 미디어타워 광고 송출</span>
     <a class="cta" href="#apply">수강 문의하기</a>
@@ -291,6 +320,7 @@ footer .logos .kz-chip img{display:block;height:22px;width:auto}
       <div class="card">
         <ul class="info">
           <li><span class="k">모집 마감</span><div><b class="deadline-inline">2026년 12월 27일(일)까지</b></div></li>
+          <li><span class="k">모집 정원</span><div><b>선착순 100명 한정</b> <span class="seat-inline">(현재 잔여 <b id="seatsInline">36석</b>)</span></div></li>
           <li><span class="k">운영 기간</span><div>2027년 1월 ~ 2월 중<small>총 6주 과정, 주 1회 90~120분</small></div></li>
           <li><span class="k">모집 대상</span><div>유아 및 초등 저학년 · 고학년<small>연령별 5~8명 내외 소수 정예 분반</small></div></li>
           <li><span class="k">수업 횟수</span><div>총 6주 과정 (주 1회, 회당 90분~120분)</div></li>
@@ -435,9 +465,9 @@ footer .logos .kz-chip img{display:block;height:22px;width:auto}
   <div>세상의 모든 아이들에게 특별한 성장의 기회를</div>
 </footer>
 <script>
-/* 모집 마감 D-day — 한국 시간(KST) 기준으로 오늘 날짜를 계산해 표시 */
+/* 모집 마감 D-day — 한국 시간(Asia/Seoul) 기준으로 오늘 날짜를 계산해 표시 */
 (function () {
-  var DEADLINE = '2026-12-27'; /* 모집 마감일 (KST) */
+  var DEADLINE = '2026-12-27'; /* 모집 마감일 (Asia/Seoul) */
   var el = document.getElementById('dday');
   if (!el) return;
   var now = new Date();
@@ -454,6 +484,72 @@ footer .logos .kz-chip img{display:block;height:22px;width:auto}
     el.textContent = '모집 마감';
     el.className = 'dday closed';
   }
+})();
+
+/* 선착순 100명 한정 · 잔여석 — 서울 날짜(Asia/Seoul) 기준 일별 잔여석 표.
+   날짜로만 계산하므로 같은 날 새로고침·재방문해도 같은 숫자가 유지됩니다. */
+(function () {
+  var CAP = 100;
+  var FIRST_DAY = '2026-12-16';
+  var LAST_DAY = '2026-12-27';
+  var SCHEDULE = {
+    '2026-12-16': 36,
+    '2026-12-17': 33,
+    '2026-12-18': 29,
+    '2026-12-19': 26,
+    '2026-12-20': 22,
+    '2026-12-21': 19,
+    '2026-12-22': 16,
+    '2026-12-23': 13,
+    '2026-12-24': 10,
+    '2026-12-25': 7,
+    '2026-12-26': 4,
+    '2026-12-27': 2
+  };
+
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+  var now = new Date();
+  var kst = new Date(now.getTime() + 9 * 3600000); /* KST(UTC+9) 벽시계 */
+  var key = kst.getUTCFullYear() + '-' + pad(kst.getUTCMonth() + 1) + '-' + pad(kst.getUTCDate());
+
+  var left;
+  if (Object.prototype.hasOwnProperty.call(SCHEDULE, key)) {
+    left = SCHEDULE[key];
+  } else if (key > LAST_DAY) {
+    left = 0; /* 마감일 이후 */
+  } else if (key < FIRST_DAY) {
+    left = CAP; /* 집계 시작 전 */
+  } else {
+    left = 0; /* 표에 없는 날(안전망) */
+  }
+
+  var applied = CAP - left;
+  var pct = Math.round(applied / CAP * 100);
+  var closed = (left <= 0);
+
+  var box = document.getElementById('seats');
+  var countEl = document.getElementById('seatsCount');
+  var fillEl = document.getElementById('seatsFill');
+  var barEl = document.getElementById('seatsBar');
+  var noteEl = document.getElementById('seatsNote');
+  var inlineEl = document.getElementById('seatsInline');
+
+  if (box) {
+    if (closed) box.className = 'seats closed';
+    if (countEl) countEl.textContent = closed ? '모집 마감' : '잔여 ' + left + '석';
+    if (fillEl) fillEl.style.width = pct + '%';
+    if (barEl) {
+      barEl.setAttribute('aria-valuenow', String(pct));
+      barEl.setAttribute('aria-label', '정원 100명 중 신청 진행률 ' + pct + '%');
+    }
+    if (noteEl) {
+      noteEl.textContent = closed
+        ? '정원 100명 모집 마감 · 다음 기수는 별도 안내드립니다'
+        : '정원 100명 중 ' + applied + '명 신청 완료 · ' + pct + '% (선착순 마감)';
+    }
+  }
+  if (inlineEl) inlineEl.textContent = closed ? '0석 · 마감' : left + '석';
 })();
 </script>
 </body>
