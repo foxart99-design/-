@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<title>폭스아트 귀크니 안내 · 김민성</title>
+<meta property="og:title" content="폭스아트 귀크니 안내 · 김민성">
+<meta property="og:description" content="김민성 학생 9~12월 출결 및 새 학기 수강 안내 · 귀큰여우창작소 청담연구센터">
+<meta property="og:image" content="https://foxart99-design.github.io/-/gwikni-character.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://foxart99-design.github.io/-/foxart-agent-minsung.html">
+<link rel="icon" href="gwikni-character.png">
+<style>
+  :root {
+    --bg: #FAF8F5;
+    --card: #FFFFFF;
+    --ink: #2B2623;
+    --muted: #7B726C;
+    --line: #EFEAE4;
+    --accent: #5C2434;
+    --accent-deep: #451828;
+    --accent-soft: #F7EDEF;
+    --gold: #C5A059;
+    --gold-soft: #F3DFAE;
+    --chip-soft: #F6EEF0;
+    --green: #2E7D52;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    padding: 20px 16px 40px;
+    word-break: keep-all;
+  }
+  .wrap { max-width: 440px; margin: 0 auto; }
+  .header {
+    display: flex; align-items: center; gap: 10px;
+    padding: 8px 4px 18px;
+  }
+  .fox-badge {
+    width: 52px; height: 52px; border-radius: 16px;
+    background: var(--accent-soft);
+    display: flex; align-items: center; justify-content: center;
+    padding: 5px; flex-shrink: 0;
+  }
+  .fox-badge img {
+    width: 100%; height: 100%;
+    object-fit: contain; display: block;
+  }
+  .hello { font-size: 15px; font-weight: 600; color: var(--ink); }
+  .hello span { display: block; font-size: 12px; font-weight: 400; color: var(--muted); margin-top: 1px; }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 20px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 10px rgba(43, 38, 35, 0.03);
+  }
+  .tag {
+    display: inline-block;
+    font-size: 11px; font-weight: 600;
+    color: var(--accent); background: var(--accent-soft);
+    padding: 4px 10px; border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  .student-title { font-size: 21px; font-weight: 700; letter-spacing: -0.02em; }
+  .period { font-size: 14px; color: var(--muted); margin-top: 4px; }
+  .greet {
+    margin-top: 14px; font-size: 14px; font-weight: 600;
+    color: var(--accent); line-height: 1.6; letter-spacing: -0.01em;
+  }
+
+  .summary-row {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: 16px; padding-top: 16px;
+    border-top: 1px solid var(--line);
+  }
+  .sum-item { flex: 1; }
+  .sum-item.right { text-align: right; }
+  .sum-label { font-size: 12px; color: var(--muted); }
+  .sum-val { font-size: 16px; font-weight: 700; margin-top: 2px; }
+  .sum-val.accent { color: var(--accent); }
+  .sum-val small { font-size: 12.5px; font-weight: 500; color: var(--muted); }
+
+  .sec-title {
+    font-size: 14px; font-weight: 700; margin-bottom: 12px;
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  }
+  .sec-sub { font-size: 12px; font-weight: 400; color: var(--muted); text-align: right; }
+  .promise-title {
+    display: inline-flex; align-items: center; gap: 7px;
+  }
+  .promise-title img {
+    height: 30px; width: auto; max-width: 44px;
+    object-fit: contain; display: block;
+  }
+
+  /* ---------- facts ---------- */
+  .facts {
+    border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+  }
+  .fact {
+    display: flex; gap: 10px; padding: 11px 13px;
+    border-bottom: 1px solid var(--line); font-size: 13.5px; line-height: 1.55;
+  }
+  .fact:last-child { border-bottom: 0; }
+  .fact .k { flex: 0 0 62px; color: var(--muted); font-size: 12.5px; }
+  .fact .v { flex: 1; min-width: 0; color: var(--ink); }
+  .fact .v b { color: var(--accent); font-weight: 700; }
+  .fact .v .dim { color: var(--muted); font-size: 12.5px; }
+  .nw { white-space: nowrap; }
+
+  /* ---------- schedule chips ---------- */
+  .chips {
+    display: flex; flex-wrap: wrap; gap: 7px;
+  }
+  .chip {
+    font-size: 13px; font-weight: 600;
+    padding: 6px 11px; border-radius: 10px;
+    background: var(--chip-soft); color: var(--accent);
+  }
+  .chip.done {
+    background: var(--accent); color: #F7EFE0;
+  }
+  .chip.off {
+    background: #F4F2EF; color: #ABA39D;
+    font-weight: 400; text-decoration: line-through;
+  }
+  .legend {
+    display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; font-size: 11.5px; color: var(--muted);
+  }
+  .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+  .dot.on { background: #E9D8DB; box-shadow: inset 0 0 0 1px #C9A6AE; }
+  .dot.done { background: var(--accent); }
+  .dot.off { background: #C8C1BC; }
+  .dot.att { background: var(--accent); }
+
+  .note-box {
+    background: var(--bg);
+    border-radius: 12px;
+    padding: 13px 14px;
+    font-size: 13.5px; color: var(--ink);
+    margin-top: 14px;
+  }
+  .note-box strong { color: var(--accent); font-weight: 700; }
+
+  /* ---------- attendance table ---------- */
+  .tbl-scroll {
+    overflow-x: auto; -webkit-overflow-scrolling: touch;
+    border: 1px solid var(--line); border-radius: 14px; background: #fff;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+  thead th {
+    background: var(--accent); color: #F7EFE0; font-weight: 600; font-size: 11px;
+    letter-spacing: .01em; padding: 9px 4px; text-align: left; white-space: nowrap;
+  }
+  thead th:first-child { padding-left: 10px; }
+  thead th:nth-child(3), thead th:nth-child(4) { text-align: right; }
+  tbody td { padding: 9px 4px; border-bottom: 1px solid var(--line); vertical-align: middle; line-height: 1.45; }
+  tbody td:first-child { padding-left: 10px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  tbody td:nth-child(2) { white-space: nowrap; }
+  tbody td:last-child { padding-right: 10px; text-align: left; }
+  tbody td.num { white-space: nowrap; font-variant-numeric: tabular-nums; text-align: right; }
+  tr.month td {
+    background: var(--accent-soft); padding: 7px 10px;
+    font-size: 12px; color: var(--accent); font-weight: 700;
+    border-bottom: 1px solid var(--line);
+  }
+  tr.month .mtag { float: right; font-size: 10.5px; font-weight: 400; color: var(--muted); }
+  tr:last-child td { border-bottom: 0; }
+  td .dot { width: 5px; height: 5px; margin-right: 4px; vertical-align: 2px; }
+  .dim { color: var(--muted); }
+  .tbl-note { font-size: 12px; color: var(--muted); margin: 12px 2px 0; line-height: 1.65; }
+
+  /* ---------- payment panel ---------- */
+  .panel {
+    background: var(--accent);
+    border: 0; color: #F7EFE0;
+    position: relative; overflow: hidden;
+    padding: 22px 20px 20px;
+  }
+  .panel::before {
+    content: ""; position: absolute; top: -60px; right: -60px; width: 150px; height: 150px;
+    border: 1px solid rgba(197, 160, 89, .28); border-radius: 50%;
+  }
+  .panel::after {
+    content: ""; position: absolute; top: -26px; right: -26px; width: 150px; height: 150px;
+    border: 1px solid rgba(197, 160, 89, .14); border-radius: 50%;
+  }
+  .ptag {
+    display: inline-block; font-size: 10.5px; letter-spacing: .12em;
+    color: var(--gold-soft); border: 1px solid rgba(197, 160, 89, .5);
+    border-radius: 999px; padding: 3px 11px; margin-bottom: 14px;
+    position: relative;
+  }
+  .prow {
+    display: flex; gap: 10px; padding: 9px 0;
+    border-top: 1px solid rgba(247, 239, 224, .16); font-size: 13.5px;
+    position: relative;
+  }
+  .prow:first-of-type { border-top: 0; }
+  .prow .pk { flex: 0 0 62px; color: rgba(247, 239, 224, .62); font-size: 12.5px; }
+  .prow .pv { flex: 1; min-width: 0; color: #F7EFE0; }
+  .prow .pv b { color: var(--gold-soft); font-weight: 600; }
+  .prow .pv .soft { color: rgba(247, 239, 224, .62); font-size: 12px; }
+  .amount {
+    margin-top: 14px; padding-top: 14px;
+    border-top: 1px solid rgba(197, 160, 89, .4); position: relative;
+  }
+  .amount .lbl { font-size: 12px; color: rgba(247, 239, 224, .66); letter-spacing: .04em; }
+  .amount .val {
+    font-size: 30px; color: var(--gold-soft); font-weight: 700;
+    letter-spacing: -0.02em; line-height: 1.25; margin-top: 2px;
+  }
+  .amount .pnote { font-size: 12px; color: rgba(247, 239, 224, .72); margin-top: 6px; }
+
+  /* ---------- 작은 약속 ---------- */
+  .promise-card {
+    background: linear-gradient(180deg, #FBF5F5 0%, #FFFFFF 42%);
+    border-color: #EFE0E2;
+  }
+  .promise-list { list-style: none; margin-top: 6px; }
+  .p-item {
+    display: flex; align-items: flex-start; gap: 11px;
+    padding: 11px 0;
+    border-top: 1px dashed #EFE3E3;
+  }
+  .p-item:first-child { border-top: 0; padding-top: 2px; }
+  .p-item:last-child { padding-bottom: 2px; }
+  .p-ico {
+    flex: 0 0 auto; width: 32px; height: 32px;
+    border-radius: 11px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 16px; line-height: 1;
+    background: var(--accent-soft);
+  }
+  .p-ico.mint  { background: #EAF6EF; }
+  .p-ico.lemon { background: #FFF6DE; }
+  .p-ico.sky   { background: #EAF2FA; }
+  .p-ico.lilac { background: #F2EEFA; }
+  .p-body { flex: 1; min-width: 0; }
+  .p-name { font-size: 13.5px; font-weight: 700; color: var(--ink); }
+  .p-text {
+    font-size: 12.5px; color: var(--muted); line-height: 1.6;
+    margin-top: 2px; word-break: keep-all;
+  }
+  .p-text strong { color: var(--accent); font-weight: 700; }
+  .promise-end {
+    margin-top: 14px; padding-top: 13px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px; color: var(--muted); text-align: center;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 10px 4px 0;
+    font-size: 12.5px; color: var(--muted); line-height: 1.8;
+  }
+  .footer a { color: var(--ink); font-weight: 600; text-decoration: none; }
+  .footer .date { display: block; font-size: 11.5px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div class="fox-badge"><img src="gwikni-character.png" alt="귀크니"></div>
+      <div class="hello">
+        폭스아트 에이전트 귀크니예요
+        <span>귀큰여우창작소 청담연구센터</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="tag">9~12월 출결·수강 안내</div>
+      <div class="student-title">김민성 학생</div>
+      <div class="period">2026. 9. 5.(토) ~ 2027. 2. 27.(토)</div>
+      <p class="greet">안녕하세요, 폭스아트(귀큰여우창작소)<br>에이전트 귀크니입니다.</p>
+
+      <div class="summary-row">
+        <div class="sum-item">
+          <div class="sum-label">새 학기 잔여</div>
+          <div class="sum-val">540분 <small>(60분 기준 9회분)</small></div>
+        </div>
+        <div class="sum-item right">
+          <div class="sum-label">수강료</div>
+          <div class="sum-val accent">681,000원</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="sec-title">
+        <span>9~11월 · 지난 등록분</span>
+        <span class="sec-sub">12회 · 60분 · 720분 약정</span>
+      </div>
+      <div class="facts">
+        <div class="fact">
+          <span class="k">수강기간</span>
+          <span class="v">2026. 9. 5. ~ 11. 28.</span>
+        </div>
+        <div class="fact">
+          <span class="k">출석</span>
+          <span class="v"><b>9회 · 750분</b> <span class="dim">(결석 4회)</span></span>
+        </div>
+        <div class="fact">
+          <span class="k">약정</span>
+          <span class="v"><b>720분 마감</b> <span class="dim">· 잔여 0분, 30분 초과</span></span>
+        </div>
+      </div>
+      <div class="note-box">
+        지난 등록분 720분은 11/28(토) 수업까지 <strong>750분</strong>으로 모두 마쳤어요.
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="sec-title">
+        <span>12~2월 · 새 학기</span>
+        <span class="sec-sub">12회 · 60분 · 720분 약정</span>
+      </div>
+      <div class="facts">
+        <div class="fact">
+          <span class="k">수강기간</span>
+          <span class="v">2026. 12. 5. ~ 2027. 2. 27.<br><span class="dim">2027. 2. 6.(토) 설 명절 휴강</span></span>
+        </div>
+        <div class="fact">
+          <span class="k">진행</span>
+          <span class="v">12/5(토) 90분 · 12/19(토) 90분</span>
+        </div>
+        <div class="fact">
+          <span class="k">결석</span>
+          <span class="v">12/12(토) 1회</span>
+        </div>
+        <div class="fact">
+          <span class="k">누적</span>
+          <span class="v"><b>180분 진행 · 잔여 540분</b><br><span class="dim">60분 기준 9회분</span></span>
+        </div>
+      </div>
+      <div class="note-box">
+        12/5(90분)와 12/19(90분) 수업으로 <strong>180분</strong> 진행됐어요. 남은 수업은 <strong>540분</strong>(60분 기준 9회분)이에요.
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="sec-title">
+        <span>토요일 수업 일정</span>
+        <span class="sec-sub">12/5·12/19 진행 · 2/6 휴강</span>
+      </div>
+      <div class="chips">
+        <span class="chip done">12/5</span>
+        <span class="chip off">12/12</span>
+        <span class="chip done">12/19</span>
+        <span class="chip">12/26</span>
+        <span class="chip">1/2</span>
+        <span class="chip">1/9</span>
+        <span class="chip">1/16</span>
+        <span class="chip">1/23</span>
+        <span class="chip">1/30</span>
+        <span class="chip off">2/6</span>
+        <span class="chip">2/13</span>
+        <span class="chip">2/20</span>
+        <span class="chip">2/27</span>
+      </div>
+      <div class="legend">
+        <span><span class="dot done"></span>진행</span>
+        <span><span class="dot on"></span>수업 예정</span>
+        <span><span class="dot off"></span>결석 · 설 명절 휴강</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="sec-title">
+        <span>9~12월 출결 상세</span>
+        <span class="sec-sub">출석 11회 · 결석 5회</span>
+      </div>
+      <div class="tbl-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>일자</th>
+              <th>구분</th>
+              <th>수업시간</th>
+              <th>수강시간</th>
+              <th>비고</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="month"><td colspan="5">9월<span class="mtag">출석 3회 · 결석 1회</span></td></tr>
+            <tr><td>09. 05 (토)</td><td><span class="dot att"></span>정규</td><td class="num">11:30~12:30</td><td class="num">60분</td><td>정규 수업</td></tr>
+            <tr><td>09. 12 (토)</td><td><span class="dot off"></span><span class="dim">결석</span></td><td class="num dim">-</td><td class="num dim">-</td><td class="dim">결석</td></tr>
+            <tr><td>09. 19 (토)</td><td><span class="dot att"></span>정규</td><td class="num dim">-</td><td class="num">60분</td><td>정규 수업</td></tr>
+            <tr><td>09. 26 (토)</td><td><span class="dot att"></span>정규</td><td class="num">16:30~18:00</td><td class="num">90분</td><td>보강 포함</td></tr>
+
+            <tr class="month"><td colspan="5">10월<span class="mtag">출석 3회 · 결석 2회</span></td></tr>
+            <tr><td>10. 03 (토)</td><td><span class="dot att"></span>정규</td><td class="num">13:00~14:00</td><td class="num">60분</td><td>정규 수업</td></tr>
+            <tr><td>10. 10 (토)</td><td><span class="dot att"></span>정규</td><td class="num">13:30~15:00</td><td class="num">90분</td><td>보강 포함</td></tr>
+            <tr><td>10. 17 (토)</td><td><span class="dot att"></span>정규</td><td class="num">13:30~15:00</td><td class="num">90분</td><td>보강 포함</td></tr>
+            <tr><td>10. 24 (토)</td><td><span class="dot off"></span><span class="dim">결석</span></td><td class="num dim">-</td><td class="num dim">-</td><td class="dim">가족여행</td></tr>
+            <tr><td>10. 31 (토)</td><td><span class="dot off"></span><span class="dim">결석</span></td><td class="num dim">-</td><td class="num dim">-</td><td class="dim">가족여행</td></tr>
+
+            <tr class="month"><td colspan="5">11월<span class="mtag">출석 3회 · 결석 1회</span></td></tr>
+            <tr><td>11. 07 (토)</td><td><span class="dot att"></span>정규</td><td class="num">10:30~12:30</td><td class="num">120분</td><td>보강 포함</td></tr>
+            <tr><td>11. 14 (토)</td><td><span class="dot att"></span>정규</td><td class="num">13:00~14:30</td><td class="num">90분</td><td>보강 포함</td></tr>
+            <tr><td>11. 21 (토)</td><td><span class="dot off"></span><span class="dim">결석</span></td><td class="num dim">-</td><td class="num dim">-</td><td class="dim">결석</td></tr>
+            <tr><td>11. 28 (토)</td><td><span class="dot att"></span>정규</td><td class="num">10:30~12:00</td><td class="num">90분</td><td>9~11월<br>약정 마감<br>(+30분 초과)</td></tr>
+
+            <tr class="month"><td colspan="5">12월<span class="mtag">출석 2회 · 결석 1회</span></td></tr>
+            <tr><td>12. 05 (토)</td><td><span class="dot att"></span>정규</td><td class="num">15:30~17:00</td><td class="num">90분</td><td>새 학기 1회차<br>(보강 포함)</td></tr>
+            <tr><td>12. 12 (토)</td><td><span class="dot off"></span><span class="dim">결석</span></td><td class="num dim">-</td><td class="num dim">-</td><td class="dim">결석</td></tr>
+            <tr><td>12. 19 (토)</td><td><span class="dot att"></span>정규</td><td class="num">11:30~13:00</td><td class="num">90분</td><td>새 학기 2회차<br>(보강 포함)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbl-note">※ 수업 시간은 등록한 정규반 기준(주 1회 토요일, 60분)으로 정리하였으며, 보강 일정에 따라 90~120분으로 진행되었습니다.</p>
+    </div>
+
+    <div class="card panel">
+      <span class="ptag">수강료 안내</span>
+      <div class="prow">
+        <span class="pk">수강료</span>
+        <span class="pv">621,000원 <span class="soft">· 12회 · 60분</span></span>
+      </div>
+      <div class="prow">
+        <span class="pk">재료비</span>
+        <span class="pv">60,000원</span>
+      </div>
+      <div class="prow">
+        <span class="pk">입금 계좌</span>
+        <span class="pv"><b>국민 638701-01-479586</b> 폭스아트</span>
+      </div>
+      <div class="amount">
+        <div class="lbl">총 수강료</div>
+        <div class="val">681,000원</div>
+        <div class="pnote">현금영수증이 필요하시면 말씀해 주세요.</div>
+      </div>
+    </div>
+
+    <div class="card promise-card">
+      <div class="sec-title">
+        <span class="promise-title"><img src="gwikni-character.png" alt="귀크니">귀크니가 알려드리는</span>
+        <span class="sec-sub">4가지</span>
+      </div>
+
+      <ul class="promise-list">
+        <li class="p-item">
+          <span class="p-ico">⏰</span>
+          <div class="p-body">
+            <div class="p-name">수업 시간</div>
+            <div class="p-text">매주 토요일 <strong>60분</strong>이에요. 보강이 있으면 90~120분으로 진행해요.</div>
+          </div>
+        </li>
+        <li class="p-item">
+          <span class="p-ico mint">🗓</span>
+          <div class="p-body">
+            <div class="p-name">수강기간</div>
+            <div class="p-text">2026. 12. 5. ~ 2027. 2. 27. · 12회예요 <span class="nw">(2/6 설 명절 휴강)</span>.</div>
+          </div>
+        </li>
+        <li class="p-item">
+          <span class="p-ico sky">🌙</span>
+          <div class="p-body">
+            <div class="p-name">결석 보강</div>
+            <div class="p-text">결석한 날은 수업 앞뒤로 <strong>30~60분씩</strong> 나누어 보강해요.</div>
+          </div>
+        </li>
+        <li class="p-item">
+          <span class="p-ico lilac">⏳</span>
+          <div class="p-body">
+            <div class="p-name">남은 수업</div>
+            <div class="p-text">새 학기 720분 중 180분 진행, <strong>540분</strong><span class="nw">(60분 기준 9회분)</span> 남았어요.</div>
+          </div>
+        </li>
+      </ul>
+
+      <div class="promise-end">약속은 여기까지! 궁금한 건 언제든 물어보세요 🦊</div>
+    </div>
+
+    <div class="footer">
+      일정 변경이나 문의는 편하게 연락 주세요 · <a href="tel:010-9519-9790">010-9519-9790</a>
+      <span class="date">2026. 12. 19. 기준</span>
+    </div>
+  </div>
+</body>
+</html>
