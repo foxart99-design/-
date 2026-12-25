@@ -15,7 +15,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="628">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&family=Noto+Serif+KR:wght@400;500;600&display=swap">
 <style>
 :root{
   --bg:#fffaf3;--surface:#ffffff;--text:#1f2a44;--muted:#5d6785;--line:#ece4d6;
@@ -305,6 +305,93 @@ footer .logos .kz-chip img{display:block;height:22px;width:auto}
   .chairman video{max-width:420px}
 }
 
+/* ===== 2026-12-25: '수업 운영 안내' → SERA 연령별 커리큘럼 (첨부 이미지 IMG_0738을 반응형 HTML로 구현) ===== */
+.curr{margin-top:26px;background:#FAF6EE;border:1px solid #DFD6C5;border-radius:22px;padding:34px 30px 28px;box-shadow:0 10px 26px rgba(31,42,68,.10);color:#2B2622;text-align:center}
+.curr *{box-sizing:border-box}
+.curr-brand{font-size:16px;font-weight:800;letter-spacing:-.1px;color:#984028;line-height:1.4}
+.curr-brand span{font-weight:900;letter-spacing:.2px}
+.curr-kicker{margin-top:20px;font-size:12px;font-weight:800;letter-spacing:.38em;text-indent:.38em;color:#8A5A1A}
+.curr-title{margin:8px 0 10px;font-family:'Noto Serif KR',Georgia,'Times New Roman',serif;font-size:clamp(30px,4.4vw,44px);font-weight:500;line-height:1.25;letter-spacing:.02em;color:#2B2622}
+.curr-lead{margin:0 auto 24px;max-width:600px;font-size:15.5px;line-height:1.6;color:#5E564C;font-weight:500;letter-spacing:-.2px}
+.curr-tags{list-style:none;margin:0 auto 24px;padding:0 6px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:900px}
+.curr-tags li{line-height:1.35}
+.curr-tags b{display:block;font-size:19px;font-weight:800;letter-spacing:-.1px}
+.curr-tags span{display:block;margin-top:1px;font-size:13px;font-weight:700}
+.curr-tags .t-story b,.curr-tags .t-story span{color:#7D2D2A}
+.curr-tags .t-empathy b,.curr-tags .t-empathy span{color:#2E6B5A}
+.curr-tags .t-resilience b,.curr-tags .t-resilience span{color:#21607A}
+.curr-tags .t-achievement b,.curr-tags .t-achievement span{color:#8A5A1A}
+.curr-cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch;text-align:left}
+.curr-card{background:#FDFCF8;border:1px solid #DFD6C5;border-radius:16px;padding:26px 24px 8px}
+.curr-card--junior{--wk-bg:#F8E0D8;--wk-fg:#A84020;--en:#984028}
+.curr-card--senior{--wk-bg:#F0E8D8;--wk-fg:#806030;--en:#786038}
+.curr-pill{display:inline-block;padding:6px 18px;border-radius:999px;background:var(--wk-bg);color:var(--wk-fg);font-size:14.5px;font-weight:800;letter-spacing:-.1px;line-height:1.45}
+.curr-sessions{margin:12px 0 2px;font-size:30px;font-weight:900;line-height:1.25;letter-spacing:-.6px;color:#2B2622}
+.curr-sessions em{font-style:normal;color:var(--wk-fg)}
+.curr-sessions-en{padding-bottom:14px;border-bottom:1px solid #DFD6C5;font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--en)}
+.curr-sessions-en span{margin:0 4px;font-weight:600;opacity:.8}
+.curr-list{list-style:none;margin:0;padding:0}
+.curr-list li{display:grid;grid-template-columns:90px 1fr;gap:10px;padding:16px 0;border-bottom:1px solid #DFD6C5}
+.curr-list li:last-child{border-bottom:0}
+.curr-wk-tag{display:inline-block;padding:2px 11px 3px;border-radius:6px;background:var(--wk-bg);color:var(--wk-fg);font-size:15px;font-weight:800;line-height:1.45;letter-spacing:-.2px;white-space:nowrap}
+.curr-tag{display:block;margin-top:8px;font-size:12.5px;font-weight:800;line-height:1.3;white-space:nowrap}
+.curr-tag.t-story{color:#7D2D2A}
+.curr-tag.t-empathy{color:#2E6B5A}
+.curr-tag.t-resilience{color:#21607A}
+.curr-tag.t-achievement{color:#8A5A1A}
+.curr-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px}
+.curr-head b{font-size:18.5px;font-weight:800;line-height:1.4;letter-spacing:-.4px;color:#2B2622}
+.curr-en{font-size:14px;font-weight:600;color:var(--en);letter-spacing:-.1px}
+.curr-body p{margin:4px 0 0;font-size:14.5px;line-height:1.65;color:#5E564C;letter-spacing:-.2px}
+.curr-project{margin-top:28px}
+.curr-project-title{font-size:15px;font-weight:800;color:#8A5A1A;letter-spacing:.02em;line-height:1.4}
+.curr-project-guide{margin:4px 0 14px;font-size:13px;line-height:1.5;color:#5E564C}
+.curr-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 16px;max-width:820px}
+.curr-tab{appearance:none;-webkit-appearance:none;font-family:inherit;cursor:pointer;border:1px solid #DFD6C5;background:#FDFCF8;color:#4A4238;font-size:14.5px;font-weight:700;padding:9px 18px;border-radius:999px;line-height:1.3;letter-spacing:-.2px;transition:background .15s,color .15s,border-color .15s,box-shadow .15s}
+.curr-tab:hover{border-color:#8A5A1A;color:#8A5A1A}
+.curr-tab.is-on{background:#7D2D2A;border-color:#7D2D2A;color:#fff;box-shadow:0 6px 14px rgba(125,45,42,.25)}
+.curr-tab:focus-visible{outline:2px solid #21607A;outline-offset:2px}
+.curr-panel{margin:0}
+.curr-slide{display:none;margin:0}
+.curr-slide.is-on{display:block}
+.curr-shot{display:block;max-width:600px;margin:0 auto;border:1px solid #DFD6C5;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 10px 26px rgba(60,40,20,.12);line-height:0}
+.curr-shot img{display:block;width:100%;height:auto}
+.curr-shot-note{margin:10px 0 0;font-size:12.5px;line-height:1.5;color:#7A6A56}
+.curr-rule{border:0;border-top:1px solid #DFD6C5;width:150px;margin:28px auto 18px}
+.curr-closing{margin:0;font-family:'Noto Serif KR',Georgia,'Times New Roman',serif;font-size:18px;font-weight:400;line-height:1.75;color:#2B2622;letter-spacing:-.2px}
+.curr-sig{margin-top:14px;font-size:12px;font-weight:800;letter-spacing:.26em;text-indent:.26em;color:#8A5A1A}
+.curr-sig span{margin:0 4px;font-weight:600;opacity:.8}
+@media(max-width:680px){
+  .curr{padding:24px 15px 22px;border-radius:18px}
+  .curr-brand{font-size:14.5px}
+  .curr-kicker{margin-top:14px;font-size:11px}
+  .curr-title{font-size:28px;margin:6px 0 8px}
+  .curr-lead{font-size:14.5px;margin-bottom:18px}
+  .curr-tags{grid-template-columns:repeat(2,1fr);gap:8px 4px;margin-bottom:18px;padding:0}
+  .curr-tags b{font-size:17px}
+  .curr-tags span{font-size:12px}
+  .curr-cards{grid-template-columns:1fr;gap:14px}
+  .curr-card{padding:18px 16px 6px;border-radius:14px}
+  .curr-pill{font-size:13.5px;padding:5px 14px}
+  .curr-sessions{font-size:26px;margin:8px 0 2px}
+  .curr-sessions-en{font-size:11px;padding-bottom:10px}
+  .curr-list li{grid-template-columns:88px 1fr;gap:8px;padding:13px 0}
+  .curr-wk-tag{font-size:13.5px;padding:2px 8px}
+  .curr-tag{font-size:12px;margin-top:6px}
+  .curr-head b{font-size:17px}
+  .curr-en{font-size:13px}
+  .curr-body p{font-size:14.5px;line-height:1.62}
+  .curr-project{margin-top:22px}
+  .curr-tabs{gap:6px;margin-bottom:12px}
+  .curr-tab{font-size:13.5px;padding:8px 13px}
+  .curr-shot{max-width:100%}
+  .curr-rule{margin:22px auto 14px}
+  .curr-closing{font-size:15.5px;line-height:1.72}
+  .curr-sig{font-size:11px;letter-spacing:.2em;text-indent:.2em}
+  .curr-sig span{margin:0 2px}
+}
+@media print{.curr,.curr-card{break-inside:avoid;page-break-inside:avoid}}
+
 </style>
 </head>
 <body>
@@ -382,18 +469,149 @@ footer .logos .kz-chip img{display:block;height:22px;width:auto}
       </div>
     </div>
 
-    <div class="sched">
-      <h4>수업 운영 안내 <span class="sched-badge">유아 6회(90분) 기준 · 초·중·고는 4회(120분) 압축 과정</span></h4>
-      <p class="sched-sub">2027년 1~2월 · 신청 후 지점별 개별 조율 · 유아 6회(90분) · 초·중·고 4회(120분)</p>
-      <ol class="weeks">
-        <li><span class="wk">1회차</span><b>주제 만나기</b><p>인문·예술 주제로 이야기를 나누고 나의 주제를 정합니다.</p></li>
-        <li><span class="wk">2회차</span><b>관찰과 스케치</b><p>소재를 관찰하고 아이디어 스케치와 스토리보드를 만듭니다.</p></li>
-        <li><span class="wk">3회차</span><b>회화 표현</b><p>색과 재료를 골라 주제를 화면 위에 옮깁니다.</p></li>
-        <li><span class="wk">4회차</span><b>입체 조형</b><p>평면 작업을 입체 조형으로 확장해 봅니다.</p></li>
-        <li><span class="wk">5회차</span><b>작품 완성</b><p>작품을 다듬고 작품 설명 카드를 작성합니다.</p></li>
-        <li><span class="wk">6회차</span><b>발표와 수료</b><p>작품을 발표하고 수료증과 SERA 성장 리포트를 안내합니다.</p></li>
-      </ol>
-      <p class="sched-note">※ 위 1~6회차 스케줄은 유아 6회(90분) 기준이며, 초·중·고 4회(120분) 과정은 같은 흐름을 4회에 맞춰 압축해 운영합니다. 일정은 신청 후 지점별로 개별 조율합니다.</p>
+    <!-- 2026-12-25: '수업 운영 안내'(1~6회차 카드) → 'SERA 연령별 커리큘럼'(IMG_0738) 반응형 구현 -->
+    <div class="curr" id="curriculum">
+      <div class="curr-brand"><span>foxart</span> 귀큰여우창작소</div>
+      <div class="curr-kicker">CURRICULUM</div>
+      <h4 class="curr-title">SERA 연령별 커리큘럼</h4>
+      <p class="curr-lead">내 이야기를 찾고, 다른 마음을 헤아리며, 다시 도전한 과정을 나눕니다.</p>
+      <ul class="curr-tags" aria-label="SERA 핵심 가치 4가지">
+        <li class="t-story"><b>Story</b><span>이야기</span></li>
+        <li class="t-empathy"><b>Empathy</b><span>공감</span></li>
+        <li class="t-resilience"><b>Resilience</b><span>회복탄력성</span></li>
+        <li class="t-achievement"><b>Achievement</b><span>성취</span></li>
+      </ul>
+
+      <div class="curr-cards">
+        <article class="curr-card curr-card--junior">
+          <span class="curr-pill">유아 · 5~7세</span>
+          <h5 class="curr-sessions"><em>6회</em> · 회당 90분</h5>
+          <div class="curr-sessions-en">SIX SESSIONS <span>/</span> 90 MIN</div>
+          <ol class="curr-list">
+            <li>
+              <div class="curr-wk"><span class="curr-wk-tag">1주차</span><span class="curr-tag t-story">Story</span></div>
+              <div class="curr-body">
+                <div class="curr-head"><b>주제 만나기</b><span class="curr-en">Find a Story</span></div>
+                <p>그림 속에서 눈길이 가는 대상을 골라 내 이야기의 주인공으로 초대합니다.</p>
+              </div>
+            </li>
+            <li>
+              <div class="curr-wk"><span class="curr-wk-tag">2주차</span><span class="curr-tag t-empathy">Empathy</span></div>
+              <div class="curr-body">
+                <div class="curr-head"><b>관찰과 스케치</b><span class="curr-en">Look and Sketch</span></div>
+                <p>주인공의 표정과 몸짓을 살펴보고 어떤 마음일지 상상해 스케치합니다.</p>
+              </div>
+            </li>
+            <li>
+              <div class="curr-wk"><span class="curr-wk-tag">3주차</span><span class="curr-tag t-empathy">Empathy</span></div>
+              <div class="curr-body">
+                <div class="curr-head"><b>회화 표현</b><span class="curr-en">Paint a Feeling</span></div>
+                <p>주인공이 기쁠 때와 외로울 때의 풍경을 색과 선으로 표현합니다.</p>
+              </div>
+            </li>
+            <li>
+              <div class="curr-wk"><span class="curr-wk-tag">4주차</span><span class="curr-tag t-resilience">Resilience</span></div>
+              <div class="curr-body">
+                <div class="curr-head"><b>입체 조형(선택)</b><span class="curr-en">Build and Retry</span></div>
+                <p>그림 속 공간을 입체로 옮겨 봅니다. 잘 서지 않으면 접는 방법을 바꿔 봅니다.</p>
+              </div>
+            </li>
+            <li>
+              <div class="curr-wk"><span class="curr-wk-tag">5주차</span><span class="curr-tag t-achievement">Achievement</span></div>
+              <div class="curr-body">
+                <div class="curr-head"><b>작품 완성</b><span class="curr-en">Finishing Touches</span></div>
+                <p>가장 마음에 드는 부분을 골라 말하고 선생님과 함께 작품 설명 카드를 씁니다.</p>
+              </div>
+            </li>
+            <li>
+              <div class="curr-wk"><span class="curr-wk-tag">6주차</span><span class="curr-tag t-achievement">Achievement</span></div>
+              <div class="curr-body">
+                <div class="curr-head"><b>발표와 수료</b><span class="curr-en">Share and Celebrate</span></div>
+                <p>내가 해낸 일을 친구들에게 소개하고 수료증과 SERA 성장 리포트를 안내받습니다.</p>
+              </div>
+            </li>
+          </ol>
+        </article>
+        <article class="curr-card curr-card--senior">
+          <span class="curr-pill">초·중·고 · 8~18세</span>
+          <h5 class="curr-sessions"><em>4회</em> · 회당 120분</h5>
+          <div class="curr-sessions-en">FOUR SESSIONS <span>/</span> 120 MIN</div>
+          <ol class="curr-list">
+            <li>
+              <div class="curr-wk"><span class="curr-wk-tag">1회차</span><span class="curr-tag t-story">Story</span></div>
+              <div class="curr-body">
+                <div class="curr-head"><b>주제 만나기</b><span class="curr-en">Find a Story</span></div>
+                <p>예술 작품에서 나의 경험과 닿는 장면을 찾고, 표현하고 싶은 주제와 그 이유를 이야기합니다.</p>
+              </div>
+            </li>
+            <li>
+              <div class="curr-wk"><span class="curr-wk-tag">2회차</span><span class="curr-tag t-empathy">Empathy</span></div>
+              <div class="curr-body">
+                <div class="curr-head"><b>관찰과 스케치</b><span class="curr-en">Shift Perspectives</span></div>
+                <p>같은 사건을 나와 상대의 시선으로 각각 상상합니다. 두 시선의 차이를 스토리보드에 담습니다.</p>
+              </div>
+            </li>
+            <li>
+              <div class="curr-wk"><span class="curr-wk-tag">3회차</span><span class="curr-tag t-resilience">Resilience</span></div>
+              <div class="curr-body">
+                <div class="curr-head"><b>회화·입체 표현</b><span class="curr-en">Experiment and Retry</span></div>
+                <p>회화와 입체를 연결하며 예상과 달라진 부분을 찾습니다. 두 가지 해결 방법을 시험하고 더 어울리는 쪽을 선택합니다.</p>
+              </div>
+            </li>
+            <li>
+              <div class="curr-wk"><span class="curr-wk-tag">4회차</span><span class="curr-tag t-achievement">Achievement</span></div>
+              <div class="curr-body">
+                <div class="curr-head"><b>작품 완성과 발표</b><span class="curr-en">Present and Reflect</span></div>
+                <p>작품 설명 카드에 다시 시도한 과정과 달라진 점을 적어 발표합니다. 수료증과 SERA 성장 리포트를 안내받습니다.</p>
+              </div>
+            </li>
+          </ol>
+        </article>
+      </div>
+
+      <div class="curr-project">
+        <div class="curr-project-title">선택 프로젝트</div>
+        <p class="curr-project-guide">5가지 프로젝트 중 원하시는 주제를 눌러 미리 보세요.</p>
+        <div class="curr-tabs" role="tablist" aria-label="선택 프로젝트 5가지">
+          <button type="button" class="curr-tab is-on" role="tab" id="curr-tab-0" aria-selected="true" aria-controls="curr-proj-0" data-i="0" tabindex="0">상상의 생태학</button>
+          <button type="button" class="curr-tab" role="tab" id="curr-tab-1" aria-selected="false" aria-controls="curr-proj-1" data-i="1" tabindex="-1">마음의 건축가</button>
+          <button type="button" class="curr-tab" role="tab" id="curr-tab-2" aria-selected="false" aria-controls="curr-proj-2" data-i="2" tabindex="-1">환상의 지도학</button>
+          <button type="button" class="curr-tab" role="tab" id="curr-tab-3" aria-selected="false" aria-controls="curr-proj-3" data-i="3" tabindex="-1">균열의 미학</button>
+          <button type="button" class="curr-tab" role="tab" id="curr-tab-4" aria-selected="false" aria-controls="curr-proj-4" data-i="4" tabindex="-1">자아의 재구성</button>
+        </div>
+        <div class="curr-panel">
+          <figure class="curr-slide is-on" id="curr-proj-0" role="tabpanel" aria-labelledby="curr-tab-0">
+            <a class="curr-shot" href="assets/sera-projects/01-ecology.jpg" target="_blank" rel="noopener" aria-label="상상의 생태학 프로젝트 이미지 크게 보기 (새 탭)">
+              <img src="assets/sera-projects/01-ecology.jpg" alt="선택 프로젝트 01 상상의 생태학 — 예시 이미지" width="1200" height="1698" loading="eager" fetchpriority="high" decoding="async">
+            </a>
+          </figure>
+          <figure class="curr-slide" id="curr-proj-1" role="tabpanel" aria-labelledby="curr-tab-1" hidden>
+            <a class="curr-shot" href="assets/sera-projects/02-architecture.jpg" target="_blank" rel="noopener" aria-label="마음의 건축가 프로젝트 이미지 크게 보기 (새 탭)">
+              <img src="assets/sera-projects/02-architecture.jpg" alt="선택 프로젝트 02 마음의 건축가 — 예시 이미지" width="1200" height="1698" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure class="curr-slide" id="curr-proj-2" role="tabpanel" aria-labelledby="curr-tab-2" hidden>
+            <a class="curr-shot" href="assets/sera-projects/03-cartography.jpg" target="_blank" rel="noopener" aria-label="환상의 지도학 프로젝트 이미지 크게 보기 (새 탭)">
+              <img src="assets/sera-projects/03-cartography.jpg" alt="선택 프로젝트 03 환상의 지도학 — 예시 이미지" width="1200" height="1698" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure class="curr-slide" id="curr-proj-3" role="tabpanel" aria-labelledby="curr-tab-3" hidden>
+            <a class="curr-shot" href="assets/sera-projects/04-fissure.jpg" target="_blank" rel="noopener" aria-label="균열의 미학 프로젝트 이미지 크게 보기 (새 탭)">
+              <img src="assets/sera-projects/04-fissure.jpg" alt="선택 프로젝트 04 균열의 미학 — 예시 이미지" width="1200" height="1698" loading="lazy" decoding="async">
+            </a>
+          </figure>
+          <figure class="curr-slide" id="curr-proj-4" role="tabpanel" aria-labelledby="curr-tab-4" hidden>
+            <a class="curr-shot" href="assets/sera-projects/05-self.jpg" target="_blank" rel="noopener" aria-label="자아의 재구성 프로젝트 이미지 크게 보기 (새 탭)">
+              <img src="assets/sera-projects/05-self.jpg" alt="선택 프로젝트 05 자아의 재구성 — 예시 이미지" width="1200" height="1698" loading="lazy" decoding="async">
+            </a>
+          </figure>
+        </div>
+        <p class="curr-shot-note">이미지를 누르면 크게 볼 수 있어요</p>
+      </div>
+
+      <hr class="curr-rule">
+      <p class="curr-closing">아이마다 다른 창작의 속도를 존중하며,<br>그 과정에서 피어나는 성장을 소중히 여깁니다.</p>
+      <div class="curr-sig">SERA JUNIOR ART MASTER <span>/</span> WINTER</div>
     </div>
   </div>
 </section>
@@ -535,6 +753,41 @@ footer .logos .kz-chip img{display:block;height:22px;width:auto}
   }
 })();
 
+</script>
+
+<script>
+/* 2026-12-25: 선택 프로젝트 탭 전환 (5가지 주제 이미지) */
+(function () {
+  var root = document.getElementById('curriculum');
+  if (!root) return;
+  var tabs = [].slice.call(root.querySelectorAll('.curr-tab'));
+  var slides = [].slice.call(root.querySelectorAll('.curr-slide'));
+  if (!tabs.length || tabs.length !== slides.length) return;
+  function show(i) {
+    tabs.forEach(function (t, k) {
+      var on = k === i;
+      t.classList.toggle('is-on', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+    });
+    slides.forEach(function (s, k) {
+      var on = k === i;
+      s.classList.toggle('is-on', on);
+      if (on) { s.removeAttribute('hidden'); } else { s.setAttribute('hidden', ''); }
+    });
+  }
+  tabs.forEach(function (t, k) {
+    t.addEventListener('click', function () { show(k); });
+    t.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        var next = (k + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length;
+        tabs[next].focus();
+        show(next);
+      }
+    });
+  });
+})();
 </script>
 </body>
 </html>
